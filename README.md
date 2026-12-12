@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Salman
 
-<!--
-**S4lmann/S4lmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack & mobile developer** â€” Bandung, Indonesia (UTC+7)
 
-Here are some ideas to get you started:
+I build complete systems, mostly where the network is unreliable and the client can't be trusted.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I'm working on
+
+**[exam-client](https://github.com/S4lmann/exam-client)** â€” a Flutter app for school exams.
+Answers are written locally first and delta-synced in the background, so a student can lose connection mid-paper and still finish. Includes an anti-cheat layer: Android kiosk mode, screenshot blocking, root/emulator detection, 3-strike auto-submit.
+
+**[admin-laravel](https://github.com/S4lmann/admin-laravel)** â€” the Laravel 12 portal that grades those exams.
+Three roles (admin / teacher / proctor), question bank, token rotation, QR exam cards, essay grading, and live proctoring. 12 feature tests.
+
+---
+
+### Stack
+
+`PHP` `Laravel` `Dart` `Flutter` `TypeScript` `Vue` `SQL` `Kotlin`
+`Riverpod` `go_router` `sqflite` `Vite` `Zod`
+`PHPUnit` `Vitest` `Playwright`
+
+---
+
+### Background
+
+- Graduated SMK Negeri 13 Bandung, TJKT (computer & network engineering), 2025
+- Samsung Innovation Campus Batch 8 â€” Python Programming
+- SEAMOLEC CODEA training
+
+---
+
+**Portfolio:** [salman-ubaidillah.my.id](https://salman-ubaidillah.my.id) Â· **Email:** salmanubaidillah72@gmail.com
